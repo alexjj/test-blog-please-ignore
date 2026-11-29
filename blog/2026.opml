@@ -22,6 +22,13 @@
           </outline>
         </outline>
         <outline text="I tried playing Stardew Valley last night. 🌽 So many people love it, and I feel like I'd love it too. However, every time I start I just think it feels like a chore that I have to do. Maybe the story gets interesting but I really don't need more chores. Speaking of doing things because other people do...I worry the Hobonichi Weeks will not last very long. " created="Sun, 29 Nov 2026 13:27:15 GMT"/>
+        <outline text="Porridge Instructions 🥣" created="Sun, 29 Nov 2026 21:16:24 GMT">
+          <outline text="No updates today, not sure what else needs adding? Think the tags idea is a bit overkill, even if it were invisible. However, thought I'd clarify custom domain settings...should that be of interest..." created="Sun, 29 Nov 2026 21:16:32 GMT"/>
+          <outline text="You need to set the DNS first, a subdomain is a CNAME to `&lt;username&gt;.github.io`, for apex domain look up the IPs on their [Help Page](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain)."/>
+          <outline text="Then set it in your Github repo Settings &gt; Pages in the Custom Domain box"/>
+          <outline text="Once that's verified you can tick enforce SSL if you like"/>
+          <outline text="Back in Porridge, Go to Blog settings &gt; Site Address and add your domain there. Publish an edit."/>
+        </outline>
       </outline>
       <outline text="28th November" type="calendarDay" date="2026-11-28">
         <outline text="![Pine cones in winter](/images/2026/11/r2-03255-001a-28090540.webp)" created="Sat, 28 Nov 2026 09:01:44 GMT"/>
