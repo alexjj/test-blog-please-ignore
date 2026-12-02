@@ -8,6 +8,8 @@
       <outline text="2nd December" type="calendarDay" date="2026-12-02">
         <outline text="![Torridon from Beinn Liath Mhor](/images/2026/12/img-4515-fujifilm-velvia-100-02203142.webp)" created="Wed, 02 Dec 2026 20:31:09 GMT"/>
         <outline text="We were driving home from swim training and my daughter says one of her friends finds my YouTube channel funny. Surely, mine is the most boring content for teenagers, or perhaps goes to prove people will watch anything. Her summary of my videos was: &quot;you climb the hill, then setup radio things, put the mic to your mouth and go *bleuhbleubhbleubhbluebh*, then smile at the camera, and pack up and go home&quot;. Sounds about right." created="Wed, 02 Dec 2026 20:31:44 GMT"/>
+        <outline text="Making a 3D printed Lego 20cm &quot;minifigure&quot; for a secret santa. I forgot I could just ask Claude to edit the .3mf file and draw on stuff as SVGs...saves a lot of time hoping someone else made it on makerworld." created="Wed, 02 Dec 2026 22:31:04 GMT"/>
+        <outline text="Found a few boxes of Diamine  ink cartridges, a mix of all sorts and then two boxes of woodland green. They're those small cartridges, like I used to use at school. One in the nib and one spare in the barrel. I'm not sure what fountain pen I used with these, and what happened to it....okay a search of my email revealed it was a Pilot Metropolitan I bought in February 2016 for $15 from jetpens. It's time for bed, not looking at fountain pens so I can use this $8 ink I found." created="Wed, 02 Dec 2026 22:33:50 GMT"/>
       </outline>
       <outline text="1st December" type="calendarDay" date="2026-12-01">
         <outline text="![Tunnel](/images/2026/12/fxe42624-01204615.webp)" created="Tue, 01 Dec 2026 20:42:02 GMT"/>
@@ -49,7 +51,7 @@
           </outline>
         </outline>
         <outline text="I tried playing Stardew Valley last night. 🌽 So many people love it, and I feel like I'd love it too. However, every time I start I just think it feels like a chore that I have to do. Maybe the story gets interesting but I really don't need more chores. Speaking of doing things because other people do...I worry the Hobonichi Weeks will not last very long. Small steps I think. I highlighted the school holidays, and added a few appointments in advance. Tomorrow is the first day of the Weeks, so I'll see what I write then. ✒️" created="Sun, 29 Nov 2026 13:27:15 GMT"/>
-        <outline text="Porridge Instructions 🥣" created="Sun, 29 Nov 2026 21:16:24 GMT">
+        <outline text="Porridge Instructions 🥣" created="Sun, 29 Nov 2026 21:16:24 GMT" list="bullets">
           <outline text="No updates today, not sure what else needs adding? Think the tags idea is a bit overkill, even if it were invisible. However, thought I'd clarify custom domain settings...should that be of interest..." created="Sun, 29 Nov 2026 21:16:32 GMT"/>
           <outline text="You need to set the DNS first, a subdomain is a CNAME to `&lt;username&gt;.github.io`, for apex domain look up the IPs on their [Help Page](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain)."/>
           <outline text="Then set it in your Github repo Settings &gt; Pages in the Custom Domain box"/>
