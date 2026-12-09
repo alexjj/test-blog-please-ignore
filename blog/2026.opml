@@ -5,6 +5,10 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="9th December" type="calendarDay" date="2026-12-09">
+        <outline text="![Twins](/images/2026/12/img-5653-09162112.jpg)" created="Wed, 09 Dec 2026 16:20:37 GMT"/>
+        <outline text="My notebook at work started out life as a journal at home...back in 2022. I'd only used it a few days then I guess I decided it was a work notebook. Seems to be the last evidence of my date stamp. I'm mostly talking about a Mac I'd bought and should I keep it or not, and if I should write in a notebook or on the computer. Four years later not a great deal has changed, apart from I sold that Mac. " created="Wed, 09 Dec 2026 16:21:15 GMT"/>
+      </outline>
       <outline text="8th December" type="calendarDay" date="2026-12-08">
         <outline text="![Today's radio setup](/images/2026/12/bb-6-08223641.webp)" created="Tue, 08 Dec 2026 22:35:36 GMT"/>
         <outline text="Was a fun [day out](https://reflector.sota.org.uk/t/gm-es-winter-activity-day-tuesday-8th-december-2026/42186) with a big group going out on the hills, even if the weather was damp! I was operating on frequencies from 7 MHz, all the way up to 2300 MHz! You might notice that's awfully close to 2.4GHz wifi 😅" created="Tue, 08 Dec 2026 22:36:43 GMT"/>
