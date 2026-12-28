@@ -5,6 +5,10 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="28th December" type="calendarDay" date="2026-12-28">
+        <outline text="Trying not to go down this rabbit hole..." created="Mon, 28 Dec 2026 23:01:52 GMT"/>
+        <outline text="https://www.youtube.com/watch?v=0pWoH1fNruA" created="Mon, 28 Dec 2026 23:02:10 GMT"/>
+      </outline>
       <outline text="27th December" type="calendarDay" date="2026-12-27">
         <outline text="![Tiny Yashica camera](/images/2026/12/img-5833-27100822.webp)" created="Sun, 27 Dec 2026 10:07:37 GMT"/>
         <outline text="I came across [Alex's blog](https://alexwennerberg.com), specifically the [Magic the Gathering post](https://alexwennerberg.com/blog/2026-08-24-mtg.html), and I liked it. So leaving a link here, mostly for myself, to find it again some other day. I can't be bothered with RSS readers or bookmark tools, and just like the randomness of finding the link again." created="Sun, 27 Dec 2026 10:06:24 GMT"/>
